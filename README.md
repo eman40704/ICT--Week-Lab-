@@ -1,2 +1,2 @@
-# ICT-Week-Lab
-update Readme file with my personal and course details.
+# ICT-Week-# ICT-Week-Lab
+This repository is crated for ICT lab
